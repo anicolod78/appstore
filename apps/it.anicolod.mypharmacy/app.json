@@ -1,5 +1,5 @@
 {
-    "packageName":  "it.nicolodi.mypharmacy",
+    "packageName":  "it.anicolod.mypharmacy",
     "slug":  "mypharmacy",
     "name":  "Armadietto",
     "summary":  "Inventario dei medicinali di casa, con scadenze e scorte sotto controllo.",
@@ -23,10 +23,10 @@
                      {
                          "versionName":  "0.1.0",
                          "versionCode":  1,
-                         "date":  "2026-12-20",
+                         "date":  "2026-12-21",
                          "apk":  "https://github.com/anicolod78/appstore/releases/download/mypharmacy-v0.1.0/mypharmacy-0.1.0.apk",
                          "size":  74310245,
-                         "sha256":  "fdde75bae72c5e650e4df7fc1456f1a821e05b4638b61a575eb0c1755ad8da5a",
+                         "sha256":  "676ebbf710913359bc28e03c0b77eb7e922504a15d1c543e28ec3c58e5e73508",
                          "changelog":  "- Prima versione pubblicata nello store."
                      }
                  ]
