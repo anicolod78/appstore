@@ -1,16 +1,30 @@
 {
-  "packageName": "it.tndigit.takemeasure",
-  "slug": "takemeasure",
-  "name": "Take Measure",
-  "summary": "Rilievo delle misure di una stanza, con pianta in scala.",
-  "description": "Crea una sessione per ogni stanza, disegna la pianta poligonale con angoli a 90° o 45°, registra la misura di ogni lato e l'altezza da terra di ogni angolo.\n\nLa forma viene mostrata in scala reale, con perimetro e area calcolati automaticamente.\n\n- Sessioni per stanza, salvate sul dispositivo\n- Disegno a griglia con lati vincolati a 90°/45°\n- Snap-to-close toccando il primo angolo\n- Perimetro e area in m e m²",
-  "category": "Utilità",
-  "author": "Alessandro Nicolodi",
-  "sourceUrl": "https://github.com/anicolod78/takemeasure",
-  "icon": "icon.png",
-  "screenshots": [],
-  "minSdk": 21,
-  "permissions": [],
-  "signingCertSha256": "1d0744e169801702586b6b8bda38be5e6a92ae98a477b580f41440a8c1600f77",
-  "releases": []
+    "packageName":  "it.tndigit.takemeasure",
+    "slug":  "takemeasure",
+    "name":  "Take Measure",
+    "summary":  "Rilievo delle misure di una stanza, con pianta in scala.",
+    "description":  "Crea una sessione per ogni stanza, disegna la pianta poligonale con angoli a 90° o 45°, registra la misura di ogni lato e l\u0027altezza da terra di ogni angolo.\n\nLa forma viene mostrata in scala reale, con perimetro e area calcolati automaticamente.\n\n- Sessioni per stanza, salvate sul dispositivo\n- Disegno a griglia con lati vincolati a 90°/45°\n- Snap-to-close toccando il primo angolo\n- Perimetro e area in m e m²",
+    "category":  "Utilità",
+    "author":  "Alessandro Nicolodi",
+    "sourceUrl":  "https://github.com/anicolod78/takemeasure",
+    "icon":  "icon.png",
+    "screenshots":  [
+
+                    ],
+    "minSdk":  21,
+    "permissions":  [
+
+                    ],
+    "signingCertSha256":  "1d0744e169801702586b6b8bda38be5e6a92ae98a477b580f41440a8c1600f77",
+    "releases":  [
+                     {
+                         "versionName":  "1.0.0",
+                         "versionCode":  1,
+                         "date":  "2026-12-20",
+                         "apk":  "https://github.com/anicolod78/appstore/releases/download/takemeasure-v1.0.0/takemeasure-1.0.0.apk",
+                         "size":  50047947,
+                         "sha256":  "2e075e051d60b2ad00fa18e9d2d953bc4fd0fb2defec83cf96362e270fa5f36d",
+                         "changelog":  "- Prima versione pubblicata nello store."
+                     }
+                 ]
 }
