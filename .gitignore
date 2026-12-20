@@ -1,0 +1,11 @@
+# Il sito viene rigenerato dalla GitHub Action a ogni push
+docs/
+
+# Mai, per nessun motivo, nel repository
+*.jks
+*.keystore
+keystore.properties
+key.properties
+local.properties
+*.apk
+*.aab

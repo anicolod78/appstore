@@ -1,0 +1,19 @@
+{
+  "packageName": "it.tndigit.mylibrary",
+  "slug": "mylibrary",
+  "name": "La mia libreria",
+  "summary": "Catalogo dei libri di casa, con ricerca online e scansione ISBN.",
+  "description": "Gestione del catalogo libri personale, volutamente più basica delle alternative commerciali.\n\n- Ricerca per ISBN o titolo su Google Books, OPAC SBN e Open Library in parallelo\n- Scansione del codice a barre con la fotocamera\n- Nessun duplicato: gli inserimenti già presenti vengono scartati\n- Griglia di copertine con filtri per titolo, autore, anno, editore e scaffale\n- Scaffali con scaffale predefinito e stato di lettura",
+  "category": "Libri",
+  "author": "Alessandro Nicolodi",
+  "sourceUrl": "https://github.com/anicolod78/mylibrary",
+  "icon": "icon.png",
+  "screenshots": [],
+  "minSdk": 21,
+  "permissions": [
+    "INTERNET",
+    "CAMERA"
+  ],
+  "signingCertSha256": "1d0744e169801702586b6b8bda38be5e6a92ae98a477b580f41440a8c1600f77",
+  "releases": []
+}

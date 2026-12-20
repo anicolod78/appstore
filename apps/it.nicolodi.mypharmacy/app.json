@@ -1,0 +1,21 @@
+{
+  "packageName": "it.nicolodi.mypharmacy",
+  "slug": "mypharmacy",
+  "name": "Armadietto",
+  "summary": "Inventario dei medicinali di casa, con scadenze e scorte sotto controllo.",
+  "description": "Ogni scatola con la sua scadenza, ogni medicinale con la sua destinazione d'uso, e un coefficiente che dice quali scadenze meritano attenzione e quali no.\n\nIl modello separa il tipo di medicinale dalla singola confezione, così da rispondere alla domanda che conta davvero: di questo medicinale mi resta qualcosa di valido?\n\nTutti i dati restano sul telefono in un database SQLite. Nessun account e nessuna chiamata di rete: il catalogo dei medicinali autorizzati in Italia è dentro l'app e il riconoscimento dei codici a barre usa un modello incorporato, quindi funziona anche senza connessione.\n\n- Tipi di medicinale con principio attivo, destinazione d'uso e scorta minima\n- Confezioni con scadenza, posizione in casa, lotto e quantità rimasta\n- Stato \"tutte scadute\" quando di un tipo non resta nulla di valido\n- Scansione del codice a barre della confezione\n- Promemoria per le scadenze vicine\n\nNota sul permesso INTERNET: compare fra quelli dichiarati perché arriva dalle librerie Google Play Services incluse da ML Kit, non da codice dell'app, che non apre alcuna connessione.",
+  "category": "Salute",
+  "author": "Alessandro Nicolodi",
+  "sourceUrl": "",
+  "icon": "icon.png",
+  "screenshots": [],
+  "minSdk": 21,
+  "permissions": [
+    "POST_NOTIFICATIONS",
+    "RECEIVE_BOOT_COMPLETED",
+    "VIBRATE",
+    "INTERNET"
+  ],
+  "signingCertSha256": "1d0744e169801702586b6b8bda38be5e6a92ae98a477b580f41440a8c1600f77",
+  "releases": []
+}

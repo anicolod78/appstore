@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" role="img" aria-label="Timeline Gallery">
+  <defs>
+    <linearGradient id="tgBg" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4C63FF"/>
+      <stop offset="0.55" stop-color="#2E3C9E"/>
+      <stop offset="1" stop-color="#151A4A"/>
+    </linearGradient>
+    <clipPath id="tgCard">
+      <path d="M37,34 H71 A7,7 0 0 1 78,41 V69 A7,7 0 0 1 71,76 H37 A7,7 0 0 1 30,69 V41 A7,7 0 0 1 37,34 Z"/>
+    </clipPath>
+  </defs>
+  <rect width="108" height="108" rx="24" fill="url(#tgBg)"/>
+  <g transform="translate(54 55) rotate(11) scale(0.97) translate(-54 -55)">
+    <path d="M37,34 H71 A7,7 0 0 1 78,41 V69 A7,7 0 0 1 71,76 H37 A7,7 0 0 1 30,69 V41 A7,7 0 0 1 37,34 Z" fill="#FFFFFF" fill-opacity="0.5"/>
+  </g>
+  <path d="M37,34 H71 A7,7 0 0 1 78,41 V69 A7,7 0 0 1 71,76 H37 A7,7 0 0 1 30,69 V41 A7,7 0 0 1 37,34 Z" fill="#FFFFFF"/>
+  <g clip-path="url(#tgCard)">
+    <circle cx="66" cy="46" r="5" fill="#FFB526"/>
+    <path d="M30,76 V62 L44,48 L57,62 L65,55 L78,66 V76 Z" fill="#7684E8"/>
+    <path d="M30,76 V70 L41,58 L51,70 L59,62 L78,76 Z" fill="#2B3794"/>
+  </g>
+</svg>

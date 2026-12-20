@@ -1,0 +1,22 @@
+{
+  "packageName": "it.launcherfacile",
+  "slug": "launcherFacile",
+  "name": "Launcher Facile",
+  "summary": "Launcher a riquadri grandi, in stile Windows Phone, per persone anziane.",
+  "description": "Una sola schermata, nessuna pagina da sfogliare, nessun trascinamento, nessun menu nascosto dietro una pressione prolungata.\n\n- Orologio grande, data per esteso e percentuale della batteria\n- Una sola griglia di riquadri colorati con icona e nome dell'app\n- Riquadri dedicati ai contatti, per chiamare con un tocco\n- Impostazioni protette, pensate per essere configurate da chi assiste",
+  "category": "Personalizzazione",
+  "author": "Alessandro Nicolodi",
+  "sourceUrl": "https://github.com/anicolod78/launcherFacile",
+  "icon": "icon.svg",
+  "screenshots": [],
+  "minSdk": 26,
+  "permissions": [
+    "INTERNET",
+    "ACCESS_NETWORK_STATE",
+    "CALL_PHONE",
+    "READ_CONTACTS",
+    "EXPAND_STATUS_BAR"
+  ],
+  "signingCertSha256": "f0dc6c6115049df3c2abd865a55056b5aa6184f0abd25a3c29629c3e42808591",
+  "releases": []
+}

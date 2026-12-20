@@ -1,0 +1,21 @@
+{
+  "packageName": "io.github.anicolod78.ricettemediche",
+  "slug": "ricettemediche",
+  "name": "Ricette mediche",
+  "summary": "Elenco dei medicinali e richiesta delle ricette al medico via email.",
+  "description": "Pensata per chi segue la terapia di un familiare: tiene aggiornato l'elenco dei farmaci e permette di richiedere le ricette senza riscrivere ogni volta la stessa email.\n\n- Elenco medicinali con nome, dosaggio e descrizione\n- Anagrafica pazienti con selezione rapida\n- Email di richiesta precompilata, con testi personalizzabili\n- Promemoria di assunzione con notifiche locali",
+  "category": "Salute",
+  "author": "Alessandro Nicolodi",
+  "sourceUrl": "https://github.com/anicolod78/ricettemediche",
+  "icon": "icon.png",
+  "screenshots": [],
+  "minSdk": 23,
+  "permissions": [
+    "INTERNET",
+    "RECEIVE_BOOT_COMPLETED",
+    "SCHEDULE_EXACT_ALARM",
+    "USE_EXACT_ALARM"
+  ],
+  "signingCertSha256": "1d0744e169801702586b6b8bda38be5e6a92ae98a477b580f41440a8c1600f77",
+  "releases": []
+}

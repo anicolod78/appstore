@@ -1,0 +1,21 @@
+{
+  "packageName": "it.anicolod.sleepnoise",
+  "slug": "sleepnoise",
+  "name": "SleepNoise",
+  "summary": "Rumore bianco e suoni ambientali per addormentarsi.",
+  "description": "Suoni riproducibili in loop, mixabili tra loro, con riproduzione in background a schermo spento.\n\n- Mix di più suoni insieme, ognuno con volume indipendente\n- Riproduzione in background con notifica e controlli play/pausa\n- Il preset viene salvato e ripristinato all'avvio\n- Loop continui senza click, con crossfade sulla giunzione",
+  "category": "Benessere",
+  "author": "Alessandro Nicolodi",
+  "sourceUrl": "https://github.com/anicolod78/sleepnoise",
+  "icon": "icon.png",
+  "screenshots": [],
+  "minSdk": 21,
+  "permissions": [
+    "FOREGROUND_SERVICE",
+    "FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+    "WAKE_LOCK",
+    "POST_NOTIFICATIONS"
+  ],
+  "signingCertSha256": "5564493054f3bb2f591b670b10bacb1df659094b523e0a95a5c09ad18c554e14",
+  "releases": []
+}
