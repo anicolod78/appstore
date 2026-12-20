@@ -1,16 +1,30 @@
 {
-  "packageName": "it.tndigit.doc_organizer",
-  "slug": "doc_organizer",
-  "name": "Doc Organizer",
-  "summary": "Scanner di documenti che esporta un unico PDF A4 pronto da stampare.",
-  "description": "Acquisisce le pagine con rilevamento automatico dei bordi, le riordina dentro un progetto e le esporta in un unico PDF A4 verticale.\n\n- Rilevamento bordi, ritaglio e correzione della prospettiva\n- Filtri bianco/nero, grigi, migliora e nitidezza\n- Riordino delle pagine con drag & drop\n- Esportazione e stampa in PDF A4",
-  "category": "Produttività",
-  "author": "Alessandro Nicolodi",
-  "sourceUrl": "https://github.com/anicolod78/doc_organizer",
-  "icon": "icon.png",
-  "screenshots": [],
-  "minSdk": 24,
-  "permissions": [],
-  "signingCertSha256": "1d0744e169801702586b6b8bda38be5e6a92ae98a477b580f41440a8c1600f77",
-  "releases": []
+    "packageName":  "it.tndigit.doc_organizer",
+    "slug":  "doc_organizer",
+    "name":  "Doc Organizer",
+    "summary":  "Scanner di documenti che esporta un unico PDF A4 pronto da stampare.",
+    "description":  "Acquisisce le pagine con rilevamento automatico dei bordi, le riordina dentro un progetto e le esporta in un unico PDF A4 verticale.\n\n- Rilevamento bordi, ritaglio e correzione della prospettiva\n- Filtri bianco/nero, grigi, migliora e nitidezza\n- Riordino delle pagine con drag \u0026 drop\n- Esportazione e stampa in PDF A4",
+    "category":  "Produttività",
+    "author":  "Alessandro Nicolodi",
+    "sourceUrl":  "https://github.com/anicolod78/doc_organizer",
+    "icon":  "icon.png",
+    "screenshots":  [
+
+                    ],
+    "minSdk":  24,
+    "permissions":  [
+
+                    ],
+    "signingCertSha256":  "1d0744e169801702586b6b8bda38be5e6a92ae98a477b580f41440a8c1600f77",
+    "releases":  [
+                     {
+                         "versionName":  "1.0.0",
+                         "versionCode":  1,
+                         "date":  "2026-12-20",
+                         "apk":  "https://github.com/anicolod78/appstore/releases/download/doc_organizer-v1.0.0/doc_organizer-1.0.0.apk",
+                         "size":  104441542,
+                         "sha256":  "35eaf5ff4c9d8c0368bb59965ef3ec55d19b4702673155e87919b3041cc78d7f",
+                         "changelog":  "- Prima versione pubblicata nello store."
+                     }
+                 ]
 }

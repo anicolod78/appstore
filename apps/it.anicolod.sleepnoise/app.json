@@ -1,21 +1,33 @@
 {
-  "packageName": "it.anicolod.sleepnoise",
-  "slug": "sleepnoise",
-  "name": "SleepNoise",
-  "summary": "Rumore bianco e suoni ambientali per addormentarsi.",
-  "description": "Suoni riproducibili in loop, mixabili tra loro, con riproduzione in background a schermo spento.\n\n- Mix di più suoni insieme, ognuno con volume indipendente\n- Riproduzione in background con notifica e controlli play/pausa\n- Il preset viene salvato e ripristinato all'avvio\n- Loop continui senza click, con crossfade sulla giunzione",
-  "category": "Benessere",
-  "author": "Alessandro Nicolodi",
-  "sourceUrl": "https://github.com/anicolod78/sleepnoise",
-  "icon": "icon.png",
-  "screenshots": [],
-  "minSdk": 21,
-  "permissions": [
-    "FOREGROUND_SERVICE",
-    "FOREGROUND_SERVICE_MEDIA_PLAYBACK",
-    "WAKE_LOCK",
-    "POST_NOTIFICATIONS"
-  ],
-  "signingCertSha256": "5564493054f3bb2f591b670b10bacb1df659094b523e0a95a5c09ad18c554e14",
-  "releases": []
+    "packageName":  "it.anicolod.sleepnoise",
+    "slug":  "sleepnoise",
+    "name":  "SleepNoise",
+    "summary":  "Rumore bianco e suoni ambientali per addormentarsi.",
+    "description":  "Suoni riproducibili in loop, mixabili tra loro, con riproduzione in background a schermo spento.\n\n- Mix di più suoni insieme, ognuno con volume indipendente\n- Riproduzione in background con notifica e controlli play/pausa\n- Il preset viene salvato e ripristinato all\u0027avvio\n- Loop continui senza click, con crossfade sulla giunzione",
+    "category":  "Benessere",
+    "author":  "Alessandro Nicolodi",
+    "sourceUrl":  "https://github.com/anicolod78/sleepnoise",
+    "icon":  "icon.png",
+    "screenshots":  [
+
+                    ],
+    "minSdk":  21,
+    "permissions":  [
+                        "FOREGROUND_SERVICE",
+                        "FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+                        "WAKE_LOCK",
+                        "POST_NOTIFICATIONS"
+                    ],
+    "signingCertSha256":  "5564493054f3bb2f591b670b10bacb1df659094b523e0a95a5c09ad18c554e14",
+    "releases":  [
+                     {
+                         "versionName":  "1.0.0",
+                         "versionCode":  1,
+                         "date":  "2026-12-20",
+                         "apk":  "https://github.com/anicolod78/appstore/releases/download/sleepnoise-v1.0.0/sleepnoise-1.0.0.apk",
+                         "size":  56011460,
+                         "sha256":  "272865a2c0fe29a165f602dcdf7266d2edb265b9dae61431061ff53814bb77be",
+                         "changelog":  "- Prima versione pubblicata nello store."
+                     }
+                 ]
 }

@@ -1,24 +1,36 @@
 {
-  "packageName": "it.photogallery",
-  "slug": "timelineGallery",
-  "name": "Timeline Gallery",
-  "summary": "Galleria che mostra anche le cartelle nascoste dalla galleria di sistema.",
-  "description": "Sostituisce la galleria di sistema quando questa nasconde dei file: il caso classico sono i media di WhatsApp, che non compaiono perché la cartella contiene un file .nomedia.\n\nLe cartelle vengono lette direttamente, senza passare dal MediaStore.\n\n- Scansione di una o più cartelle scelte a mano, anche su microSD\n- Accesso tramite SAF oppure percorso diretto\n- I file .nomedia vengono ignorati\n- Kotlin e Jetpack Compose, Material 3",
-  "category": "Foto",
-  "author": "Alessandro Nicolodi",
-  "sourceUrl": "https://github.com/anicolod78/timelineGallery",
-  "icon": "icon.svg",
-  "screenshots": [],
-  "minSdk": 26,
-  "permissions": [
-    "READ_MEDIA_IMAGES",
-    "READ_MEDIA_VIDEO",
-    "ACCESS_MEDIA_LOCATION",
-    "MANAGE_EXTERNAL_STORAGE",
-    "READ_EXTERNAL_STORAGE",
-    "WRITE_EXTERNAL_STORAGE",
-    "WAKE_LOCK"
-  ],
-  "signingCertSha256": "1d0744e169801702586b6b8bda38be5e6a92ae98a477b580f41440a8c1600f77",
-  "releases": []
+    "packageName":  "it.photogallery",
+    "slug":  "timelineGallery",
+    "name":  "Timeline Gallery",
+    "summary":  "Galleria che mostra anche le cartelle nascoste dalla galleria di sistema.",
+    "description":  "Sostituisce la galleria di sistema quando questa nasconde dei file: il caso classico sono i media di WhatsApp, che non compaiono perché la cartella contiene un file .nomedia.\n\nLe cartelle vengono lette direttamente, senza passare dal MediaStore.\n\n- Scansione di una o più cartelle scelte a mano, anche su microSD\n- Accesso tramite SAF oppure percorso diretto\n- I file .nomedia vengono ignorati\n- Kotlin e Jetpack Compose, Material 3",
+    "category":  "Foto",
+    "author":  "Alessandro Nicolodi",
+    "sourceUrl":  "https://github.com/anicolod78/timelineGallery",
+    "icon":  "icon.svg",
+    "screenshots":  [
+
+                    ],
+    "minSdk":  26,
+    "permissions":  [
+                        "READ_MEDIA_IMAGES",
+                        "READ_MEDIA_VIDEO",
+                        "ACCESS_MEDIA_LOCATION",
+                        "MANAGE_EXTERNAL_STORAGE",
+                        "READ_EXTERNAL_STORAGE",
+                        "WRITE_EXTERNAL_STORAGE",
+                        "WAKE_LOCK"
+                    ],
+    "signingCertSha256":  "1d0744e169801702586b6b8bda38be5e6a92ae98a477b580f41440a8c1600f77",
+    "releases":  [
+                     {
+                         "versionName":  "1.0",
+                         "versionCode":  1,
+                         "date":  "2026-12-20",
+                         "apk":  "https://github.com/anicolod78/appstore/releases/download/timelineGallery-v1.0/timelineGallery-1.0.apk",
+                         "size":  2908208,
+                         "sha256":  "b1657583b83ea39ab20454ce370dfcf4801245743daf14fa5623d5c966870256",
+                         "changelog":  "- Prima versione pubblicata nello store."
+                     }
+                 ]
 }

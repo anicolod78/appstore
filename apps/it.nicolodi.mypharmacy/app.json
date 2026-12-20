@@ -1,21 +1,33 @@
 {
-  "packageName": "it.nicolodi.mypharmacy",
-  "slug": "mypharmacy",
-  "name": "Armadietto",
-  "summary": "Inventario dei medicinali di casa, con scadenze e scorte sotto controllo.",
-  "description": "Ogni scatola con la sua scadenza, ogni medicinale con la sua destinazione d'uso, e un coefficiente che dice quali scadenze meritano attenzione e quali no.\n\nIl modello separa il tipo di medicinale dalla singola confezione, così da rispondere alla domanda che conta davvero: di questo medicinale mi resta qualcosa di valido?\n\nTutti i dati restano sul telefono in un database SQLite. Nessun account e nessuna chiamata di rete: il catalogo dei medicinali autorizzati in Italia è dentro l'app e il riconoscimento dei codici a barre usa un modello incorporato, quindi funziona anche senza connessione.\n\n- Tipi di medicinale con principio attivo, destinazione d'uso e scorta minima\n- Confezioni con scadenza, posizione in casa, lotto e quantità rimasta\n- Stato \"tutte scadute\" quando di un tipo non resta nulla di valido\n- Scansione del codice a barre della confezione\n- Promemoria per le scadenze vicine\n\nNota sul permesso INTERNET: compare fra quelli dichiarati perché arriva dalle librerie Google Play Services incluse da ML Kit, non da codice dell'app, che non apre alcuna connessione.",
-  "category": "Salute",
-  "author": "Alessandro Nicolodi",
-  "sourceUrl": "",
-  "icon": "icon.png",
-  "screenshots": [],
-  "minSdk": 21,
-  "permissions": [
-    "POST_NOTIFICATIONS",
-    "RECEIVE_BOOT_COMPLETED",
-    "VIBRATE",
-    "INTERNET"
-  ],
-  "signingCertSha256": "1d0744e169801702586b6b8bda38be5e6a92ae98a477b580f41440a8c1600f77",
-  "releases": []
+    "packageName":  "it.nicolodi.mypharmacy",
+    "slug":  "mypharmacy",
+    "name":  "Armadietto",
+    "summary":  "Inventario dei medicinali di casa, con scadenze e scorte sotto controllo.",
+    "description":  "Ogni scatola con la sua scadenza, ogni medicinale con la sua destinazione d\u0027uso, e un coefficiente che dice quali scadenze meritano attenzione e quali no.\n\nIl modello separa il tipo di medicinale dalla singola confezione, così da rispondere alla domanda che conta davvero: di questo medicinale mi resta qualcosa di valido?\n\nTutti i dati restano sul telefono in un database SQLite. Nessun account e nessuna chiamata di rete: il catalogo dei medicinali autorizzati in Italia è dentro l\u0027app e il riconoscimento dei codici a barre usa un modello incorporato, quindi funziona anche senza connessione.\n\n- Tipi di medicinale con principio attivo, destinazione d\u0027uso e scorta minima\n- Confezioni con scadenza, posizione in casa, lotto e quantità rimasta\n- Stato \"tutte scadute\" quando di un tipo non resta nulla di valido\n- Scansione del codice a barre della confezione\n- Promemoria per le scadenze vicine\n\nNota sul permesso INTERNET: compare fra quelli dichiarati perché arriva dalle librerie Google Play Services incluse da ML Kit, non da codice dell\u0027app, che non apre alcuna connessione.",
+    "category":  "Salute",
+    "author":  "Alessandro Nicolodi",
+    "sourceUrl":  "",
+    "icon":  "icon.png",
+    "screenshots":  [
+
+                    ],
+    "minSdk":  21,
+    "permissions":  [
+                        "POST_NOTIFICATIONS",
+                        "RECEIVE_BOOT_COMPLETED",
+                        "VIBRATE",
+                        "INTERNET"
+                    ],
+    "signingCertSha256":  "1d0744e169801702586b6b8bda38be5e6a92ae98a477b580f41440a8c1600f77",
+    "releases":  [
+                     {
+                         "versionName":  "0.1.0",
+                         "versionCode":  1,
+                         "date":  "2026-12-20",
+                         "apk":  "https://github.com/anicolod78/appstore/releases/download/mypharmacy-v0.1.0/mypharmacy-0.1.0.apk",
+                         "size":  74310245,
+                         "sha256":  "fdde75bae72c5e650e4df7fc1456f1a821e05b4638b61a575eb0c1755ad8da5a",
+                         "changelog":  "- Prima versione pubblicata nello store."
+                     }
+                 ]
 }

@@ -1,16 +1,30 @@
 {
-  "packageName": "it.tndigit.clinical_results",
-  "slug": "clinical_results",
-  "name": "Risultati clinici",
-  "summary": "Archivio personale di referti di laboratorio, confrontabili nel tempo.",
-  "description": "Acquisisce un referto da PDF, galleria o fotocamera, ne estrae i singoli valori e li rende confrontabili nel tempo, in tabella e in grafico.\n\nI referti sono dati sanitari: il database è cifrato per intero, non campo per campo.\n\n- Importazione da PDF, galleria o fotocamera\n- Estrazione dei valori e confronto storico\n- Tabelle e grafici per ogni parametro\n- Database cifrato",
-  "category": "Salute",
-  "author": "Alessandro Nicolodi",
-  "sourceUrl": "https://github.com/anicolod78/clinical_results",
-  "icon": "icon.png",
-  "screenshots": [],
-  "minSdk": 21,
-  "permissions": [],
-  "signingCertSha256": "96d8d47a8b4569b2316861fbc4c95223e082b1326f43b52b7be37440d288901f",
-  "releases": []
+    "packageName":  "it.tndigit.clinical_results",
+    "slug":  "clinical_results",
+    "name":  "Risultati clinici",
+    "summary":  "Archivio personale di referti di laboratorio, confrontabili nel tempo.",
+    "description":  "Acquisisce un referto da PDF, galleria o fotocamera, ne estrae i singoli valori e li rende confrontabili nel tempo, in tabella e in grafico.\n\nI referti sono dati sanitari: il database è cifrato per intero, non campo per campo.\n\n- Importazione da PDF, galleria o fotocamera\n- Estrazione dei valori e confronto storico\n- Tabelle e grafici per ogni parametro\n- Database cifrato",
+    "category":  "Salute",
+    "author":  "Alessandro Nicolodi",
+    "sourceUrl":  "https://github.com/anicolod78/clinical_results",
+    "icon":  "icon.png",
+    "screenshots":  [
+
+                    ],
+    "minSdk":  21,
+    "permissions":  [
+
+                    ],
+    "signingCertSha256":  "96d8d47a8b4569b2316861fbc4c95223e082b1326f43b52b7be37440d288901f",
+    "releases":  [
+                     {
+                         "versionName":  "1.0.0",
+                         "versionCode":  1,
+                         "date":  "2026-12-20",
+                         "apk":  "https://github.com/anicolod78/appstore/releases/download/clinical_results-v1.0.0/clinical_results-1.0.0.apk",
+                         "size":  45571932,
+                         "sha256":  "585ae0171842df65e7c859996bd0bd6951c412d92568bb521fc964755468c75c",
+                         "changelog":  "- Prima versione pubblicata nello store."
+                     }
+                 ]
 }

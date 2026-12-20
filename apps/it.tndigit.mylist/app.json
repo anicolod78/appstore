@@ -1,16 +1,30 @@
 {
-  "packageName": "it.tndigit.mylist",
-  "slug": "mylist",
-  "name": "Lista spesa",
-  "summary": "Lista della spesa condivisa via messaggi, senza account né server.",
-  "description": "La lista si alimenta anche dai messaggi: condividi un testo da WhatsApp o da un SMS verso l'app e il parser lo trasforma in voci. \"latte, pane / 2 uova / - pomodori\" diventa quattro elementi.\n\nNon c'è un server dietro: la condivisione passa dal menu \"Condividi\" di Android, e i dati restano sul telefono.\n\n- Aggiunta rapida dal campo in basso\n- Importazione da un messaggio condiviso con l'app\n- Spunta, conferma degli acquisti e cancellazione definitiva in due passaggi\n- Modifica e cancellazione singola con lo swipe\n- Salvataggio automatico in locale",
-  "category": "Produttività",
-  "author": "Alessandro Nicolodi",
-  "sourceUrl": "https://github.com/anicolod78/mylist",
-  "icon": "icon.png",
-  "screenshots": [],
-  "minSdk": 21,
-  "permissions": [],
-  "signingCertSha256": "1d0744e169801702586b6b8bda38be5e6a92ae98a477b580f41440a8c1600f77",
-  "releases": []
+    "packageName":  "it.tndigit.mylist",
+    "slug":  "mylist",
+    "name":  "Lista spesa",
+    "summary":  "Lista della spesa condivisa via messaggi, senza account né server.",
+    "description":  "La lista si alimenta anche dai messaggi: condividi un testo da WhatsApp o da un SMS verso l\u0027app e il parser lo trasforma in voci. \"latte, pane / 2 uova / - pomodori\" diventa quattro elementi.\n\nNon c\u0027è un server dietro: la condivisione passa dal menu \"Condividi\" di Android, e i dati restano sul telefono.\n\n- Aggiunta rapida dal campo in basso\n- Importazione da un messaggio condiviso con l\u0027app\n- Spunta, conferma degli acquisti e cancellazione definitiva in due passaggi\n- Modifica e cancellazione singola con lo swipe\n- Salvataggio automatico in locale",
+    "category":  "Produttività",
+    "author":  "Alessandro Nicolodi",
+    "sourceUrl":  "https://github.com/anicolod78/mylist",
+    "icon":  "icon.png",
+    "screenshots":  [
+
+                    ],
+    "minSdk":  21,
+    "permissions":  [
+
+                    ],
+    "signingCertSha256":  "1d0744e169801702586b6b8bda38be5e6a92ae98a477b580f41440a8c1600f77",
+    "releases":  [
+                     {
+                         "versionName":  "1.0.0",
+                         "versionCode":  1,
+                         "date":  "2026-12-20",
+                         "apk":  "https://github.com/anicolod78/appstore/releases/download/mylist-v1.0.0/mylist-1.0.0.apk",
+                         "size":  53230892,
+                         "sha256":  "846ff23574ce775ab7908f6fbe8afe5d5ba3c382f3e73dae4a28ea3e6ba63351",
+                         "changelog":  "- Prima versione pubblicata nello store."
+                     }
+                 ]
 }

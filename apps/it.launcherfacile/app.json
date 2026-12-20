@@ -1,22 +1,34 @@
 {
-  "packageName": "it.launcherfacile",
-  "slug": "launcherFacile",
-  "name": "Launcher Facile",
-  "summary": "Launcher a riquadri grandi, in stile Windows Phone, per persone anziane.",
-  "description": "Una sola schermata, nessuna pagina da sfogliare, nessun trascinamento, nessun menu nascosto dietro una pressione prolungata.\n\n- Orologio grande, data per esteso e percentuale della batteria\n- Una sola griglia di riquadri colorati con icona e nome dell'app\n- Riquadri dedicati ai contatti, per chiamare con un tocco\n- Impostazioni protette, pensate per essere configurate da chi assiste",
-  "category": "Personalizzazione",
-  "author": "Alessandro Nicolodi",
-  "sourceUrl": "https://github.com/anicolod78/launcherFacile",
-  "icon": "icon.svg",
-  "screenshots": [],
-  "minSdk": 26,
-  "permissions": [
-    "INTERNET",
-    "ACCESS_NETWORK_STATE",
-    "CALL_PHONE",
-    "READ_CONTACTS",
-    "EXPAND_STATUS_BAR"
-  ],
-  "signingCertSha256": "f0dc6c6115049df3c2abd865a55056b5aa6184f0abd25a3c29629c3e42808591",
-  "releases": []
+    "packageName":  "it.launcherfacile",
+    "slug":  "launcherFacile",
+    "name":  "Launcher Facile",
+    "summary":  "Launcher a riquadri grandi, in stile Windows Phone, per persone anziane.",
+    "description":  "Una sola schermata, nessuna pagina da sfogliare, nessun trascinamento, nessun menu nascosto dietro una pressione prolungata.\n\n- Orologio grande, data per esteso e percentuale della batteria\n- Una sola griglia di riquadri colorati con icona e nome dell\u0027app\n- Riquadri dedicati ai contatti, per chiamare con un tocco\n- Impostazioni protette, pensate per essere configurate da chi assiste",
+    "category":  "Personalizzazione",
+    "author":  "Alessandro Nicolodi",
+    "sourceUrl":  "https://github.com/anicolod78/launcherFacile",
+    "icon":  "icon.svg",
+    "screenshots":  [
+
+                    ],
+    "minSdk":  26,
+    "permissions":  [
+                        "INTERNET",
+                        "ACCESS_NETWORK_STATE",
+                        "CALL_PHONE",
+                        "READ_CONTACTS",
+                        "EXPAND_STATUS_BAR"
+                    ],
+    "signingCertSha256":  "f0dc6c6115049df3c2abd865a55056b5aa6184f0abd25a3c29629c3e42808591",
+    "releases":  [
+                     {
+                         "versionName":  "1.3",
+                         "versionCode":  4,
+                         "date":  "2026-12-20",
+                         "apk":  "https://github.com/anicolod78/appstore/releases/download/launcherFacile-v1.3/launcherFacile-1.3.apk",
+                         "size":  2990918,
+                         "sha256":  "b53925085c85659ba3345a019c9fc7bbf6a057b2336fbbb6b1697f875232dba3",
+                         "changelog":  "- Prima versione pubblicata nello store."
+                     }
+                 ]
 }
