@@ -1,5 +1,5 @@
 {
-    "packageName":  "it.tndigit.mylibrary",
+    "packageName":  "it.anicolod.mylibrary",
     "slug":  "mylibrary",
     "name":  "La mia libreria",
     "summary":  "Catalogo dei libri di casa, con ricerca online e scansione ISBN.",
@@ -23,8 +23,8 @@
                          "versionCode":  1,
                          "date":  "2026-12-20",
                          "apk":  "https://github.com/anicolod78/appstore/releases/download/mylibrary-v1.0.0/mylibrary-1.0.0.apk",
-                         "size":  71175162,
-                         "sha256":  "43785049088c49d05a827e15120d590ec366904ab22a0a2a68b15ca83483f0b2",
+                         "size":  71175166,
+                         "sha256":  "ba56d291bc7daef8202efd08b22a8bd8d6478c7418be4e9dcd55f92d59347695",
                          "changelog":  "- Prima versione pubblicata nello store."
                      }
                  ]

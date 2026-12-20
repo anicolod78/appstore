@@ -1,5 +1,5 @@
 {
-    "packageName":  "it.tndigit.takemeasure",
+    "packageName":  "it.anicolod.takemeasure",
     "slug":  "takemeasure",
     "name":  "Take Measure",
     "summary":  "Rilievo delle misure di una stanza, con pianta in scala.",
@@ -23,7 +23,7 @@
                          "date":  "2026-12-20",
                          "apk":  "https://github.com/anicolod78/appstore/releases/download/takemeasure-v1.0.0/takemeasure-1.0.0.apk",
                          "size":  50047947,
-                         "sha256":  "2e075e051d60b2ad00fa18e9d2d953bc4fd0fb2defec83cf96362e270fa5f36d",
+                         "sha256":  "0c6e0cf1da2fa27866612e5596c31ef8978cd1e32dab9a62a64c9b09870cdcd2",
                          "changelog":  "- Prima versione pubblicata nello store."
                      }
                  ]

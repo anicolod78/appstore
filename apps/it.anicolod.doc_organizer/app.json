@@ -1,5 +1,5 @@
 {
-    "packageName":  "it.tndigit.doc_organizer",
+    "packageName":  "it.anicolod.doc_organizer",
     "slug":  "doc_organizer",
     "name":  "Doc Organizer",
     "summary":  "Scanner di documenti che esporta un unico PDF A4 pronto da stampare.",
@@ -22,8 +22,8 @@
                          "versionCode":  1,
                          "date":  "2026-12-20",
                          "apk":  "https://github.com/anicolod78/appstore/releases/download/doc_organizer-v1.0.0/doc_organizer-1.0.0.apk",
-                         "size":  104441542,
-                         "sha256":  "35eaf5ff4c9d8c0368bb59965ef3ec55d19b4702673155e87919b3041cc78d7f",
+                         "size":  104441546,
+                         "sha256":  "dcab0f9e11c761add454ade1df7f57ee1e4d538e7bca139e5f5267eb454168ae",
                          "changelog":  "- Prima versione pubblicata nello store."
                      }
                  ]

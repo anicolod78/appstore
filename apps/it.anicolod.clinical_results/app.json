@@ -1,5 +1,5 @@
 {
-    "packageName":  "it.tndigit.clinical_results",
+    "packageName":  "it.anicolod.clinical_results",
     "slug":  "clinical_results",
     "name":  "Risultati clinici",
     "summary":  "Archivio personale di referti di laboratorio, confrontabili nel tempo.",
@@ -22,8 +22,8 @@
                          "versionCode":  1,
                          "date":  "2026-12-20",
                          "apk":  "https://github.com/anicolod78/appstore/releases/download/clinical_results-v1.0.0/clinical_results-1.0.0.apk",
-                         "size":  45571932,
-                         "sha256":  "585ae0171842df65e7c859996bd0bd6951c412d92568bb521fc964755468c75c",
+                         "size":  45571944,
+                         "sha256":  "b98fbab112b83decdb20221e1d8d2c893b90777548756a4d59dcddce0cc82147",
                          "changelog":  "- Prima versione pubblicata nello store."
                      }
                  ]

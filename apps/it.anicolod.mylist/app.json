@@ -1,5 +1,5 @@
 {
-    "packageName":  "it.tndigit.mylist",
+    "packageName":  "it.anicolod.mylist",
     "slug":  "mylist",
     "name":  "Lista spesa",
     "summary":  "Lista della spesa condivisa via messaggi, senza account né server.",
@@ -23,7 +23,7 @@
                          "date":  "2026-12-20",
                          "apk":  "https://github.com/anicolod78/appstore/releases/download/mylist-v1.0.0/mylist-1.0.0.apk",
                          "size":  53230892,
-                         "sha256":  "846ff23574ce775ab7908f6fbe8afe5d5ba3c382f3e73dae4a28ea3e6ba63351",
+                         "sha256":  "2f7ed153e941b96332d0882c7c8baa34d008df375c77293870aba4fd1246554d",
                          "changelog":  "- Prima versione pubblicata nello store."
                      }
                  ]
