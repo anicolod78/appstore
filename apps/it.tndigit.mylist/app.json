@@ -6,7 +6,7 @@
   "description": "La lista si alimenta anche dai messaggi: condividi un testo da WhatsApp o da un SMS verso l'app e il parser lo trasforma in voci. \"latte, pane / 2 uova / - pomodori\" diventa quattro elementi.\n\nNon c'è un server dietro: la condivisione passa dal menu \"Condividi\" di Android, e i dati restano sul telefono.\n\n- Aggiunta rapida dal campo in basso\n- Importazione da un messaggio condiviso con l'app\n- Spunta, conferma degli acquisti e cancellazione definitiva in due passaggi\n- Modifica e cancellazione singola con lo swipe\n- Salvataggio automatico in locale",
   "category": "Produttività",
   "author": "Alessandro Nicolodi",
-  "sourceUrl": "",
+  "sourceUrl": "https://github.com/anicolod78/mylist",
   "icon": "icon.png",
   "screenshots": [],
   "minSdk": 21,
